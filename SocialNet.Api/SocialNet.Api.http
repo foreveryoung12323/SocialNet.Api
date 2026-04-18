@@ -1,0 +1,6 @@
+@SocialNet.Api_HostAddress = http://localhost:5258
+
+GET {{SocialNet.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
